@@ -1,27 +1,27 @@
-# Документация Stabion AI
+# Documentation
 
-Всё, что нужно, чтобы начать работать с API-ключом Stabion AI.
+Everything you need to start working with a Stabion AI API key.
 
-| Гайд | Для чего |
+| Guide | What it covers |
 |---|---|
-| [Быстрый старт](quickstart.md) | Покупка, активация, первый запрос за 3 минуты |
-| [Инструменты](tools.md) | Claude Code, Codex CLI, Cursor, Cline, Roo, Continue, Zed, Aider, Open WebUI |
-| [SDK и фреймворки](sdk.md) | OpenAI SDK (Python/Node), Anthropic SDK, LangChain, LlamaIndex |
-| [Модели](models.md) | Список моделей и как их правильно указывать |
-| [Ошибки и диагностика](troubleshooting.md) | Коды ошибок, лимиты, типовые проблемы |
-| [Тарифы](../pricing.md) | Сетка пакетов и что выбрать |
+| [Quick start](quickstart.md) | Buy, activate, first request in 3 minutes |
+| [Tools](tools.md) | Claude Code, Codex CLI, Cursor, Cline, Roo, Continue, Zed, Aider, Open WebUI |
+| [SDKs and frameworks](sdk.md) | OpenAI SDK (Python/Node), Anthropic SDK, LangChain, LlamaIndex |
+| [Models](models.md) | Model list and how to reference them correctly |
+| [Errors and troubleshooting](troubleshooting.md) | Status codes, limits, common problems |
+| [Pricing](../pricing.md) | Pack grid and what to choose |
 
-## Базовые адреса
+## Base URLs
 
 ```
-Anthropic-стиль:  https://api.stabion.store
-OpenAI-стиль:     https://api.stabion.store/v1
+Anthropic style:  https://api.stabion.store
+OpenAI style:     https://api.stabion.store/v1
 ```
 
-Правило простое: инструмент, который просит «Anthropic base URL» — получает адрес **без** `/v1`. Инструмент, который просит «OpenAI base URL» — получает адрес **с** `/v1`.
+The rule is simple: a tool that asks for an "Anthropic base URL" gets the address **without** `/v1`. A tool that asks for an "OpenAI base URL" gets the address **with** `/v1`.
 
-## Ключ
+## The key
 
-- Формат: `sk-...`, выдаётся после покупки пакета.
-- Активируется первым запросом.
-- Остаток и срок: [stabion.store/check](https://stabion.store/check).
+- Format: `sk-...`, issued after you buy a pack.
+- Activates on first request.
+- Balance and expiry: [stabion.store/check](https://stabion.store/check).

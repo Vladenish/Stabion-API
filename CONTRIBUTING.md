@@ -1,26 +1,26 @@
 # Contributing
 
-Спасибо за интерес к Stabion AI.
+Thanks for your interest in Stabion AI.
 
-## Что приветствуется
+## What is welcome
 
-- Сообщения о неточностях в документации (описка, устаревшая команда, неверный адрес).
-- Гайды по инструментам, которых ещё нет в [docs/tools.md](docs/tools.md).
-- Исправления в примерах кода.
+- Reports of inaccuracies in the documentation (typos, outdated commands, wrong URLs).
+- Guides for tools not yet covered in [docs/tools.md](docs/tools.md).
+- Fixes in code examples.
 
-## Как предложить изменение
+## How to propose a change
 
-1. Откройте issue с описанием проблемы.
-2. Сделайте форк и небольшую ветку под одну правку.
-3. Пришлите pull request с кратким описанием.
+1. Open an issue describing the problem.
+2. Fork the repo and create a small branch scoped to one change.
+3. Send a pull request with a short description.
 
-## Правила
+## Rules
 
-- Не добавляйте реальные ключи, токены и персональные данные — даже в примерах.
-- Примеры должны работать как есть: копировал → вставил → работает.
-- Изменения в [pricing.md](pricing.md) принимаются только от команды Stabion AI: цены меняются на стороне сервиса. При расхождении с [stabion.store](https://stabion.store) ориентируйтесь на сайт.
-- Тексты и оформление остаются под [NOTICE.md](NOTICE.md) — правки в них обсуждаются отдельно.
+- Never add real keys, tokens or personal data — not even in examples.
+- Examples must work as-is: copy → paste → works.
+- Changes to [pricing.md](pricing.md) are accepted only from the Stabion AI team: prices are set on the service side. If it disagrees with [stabion.store](https://stabion.store), the site wins.
+- Texts and presentation remain under [NOTICE.md](NOTICE.md) — changes to them are discussed separately.
 
-## Вопросы
+## Questions
 
-Не по документации, а по работе сервиса — [бот поддержки](https://t.me/stabionAPI_support_bot).
+Service questions rather than documentation — [support bot](https://t.me/stabionAPI_support_bot).

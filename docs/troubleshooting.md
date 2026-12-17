@@ -1,69 +1,69 @@
-# Ошибки и диагностика
+# Errors and troubleshooting
 
-## Коды HTTP
+## HTTP status codes
 
-| Код | Что значит | Что делать |
+| Code | Meaning | What to do |
 |---|---|---|
-| `401` | Ключ неверный или не передан | Проверьте, что заголовок `Authorization: Bearer sk-...` и ключ целиком |
-| `403` | Ключ не даёт доступа к этой модели | Пакет покрывает не все модели — проверьте список на [stabion.store/check](https://stabion.store/check) |
-| `404` | Неверный путь | Anthropic-стиль — без `/v1`, OpenAI-стиль — с `/v1` |
-| `429` | Достигнут лимит | Для daily-пакетов — ждать 00:00 UTC. Для request/token — пакет исчерпан |
-| `500` / `502` / `503` | Сбой на стороне провайдера | Повторите запрос через несколько секунд |
-| `529` | Перегрузка модели | Повторите с задержкой или смените модель |
+| `401` | Key is invalid or missing | Check that the header is `Authorization: Bearer sk-...` and the key is complete |
+| `403` | Your key has no access to this model | The pack covers only some models — check the list at [stabion.store/check](https://stabion.store/check) |
+| `404` | Wrong path | Anthropic style — no `/v1`; OpenAI style — with `/v1` |
+| `429` | Limit reached | Daily packs: wait for 00:00 UTC. Request/token packs: allowance is used up |
+| `500` / `502` / `503` | Provider-side failure | Retry in a few seconds |
+| `529` | Model overloaded | Retry with a delay or switch models |
 
-## Типовые проблемы
+## Common problems
 
-### «Model not found»
-Имя модели указано неточно — регистр важен. Возьмите точное имя из [models.md](models.md) или из списка на странице проверки ключа.
+### "Model not found"
+The model name is inexact — case matters. Take the exact name from [models.md](models.md) or from the key check page.
 
-### «Invalid API key»
-- Ключ скопирован частично — проверьте, что начинается с `sk-` и не содержит пробелов.
-- Ключ уже истёк — срок считается от первого запроса.
-- Ключ от другого сервиса — работает только с `api.stabion.store`.
+### "Invalid API key"
+- The key was copied partially — check that it starts with `sk-` and has no spaces.
+- The key has expired — validity is counted from the first request.
+- The key belongs to another service — only `api.stabion.store` is supported.
 
-### «401» в Claude Code
-Claude Code использует переменные с префиксом `ANTHROPIC_`:
+### 401 in Claude Code
+Claude Code reads variables prefixed with `ANTHROPIC_`:
 
 ```bash
 export ANTHROPIC_BASE_URL="https://api.stabion.store"
-export ANTHROPIC_AUTH_TOKEN="sk-ВАШ_КЛЮЧ"
+export ANTHROPIC_AUTH_TOKEN="sk-YOUR_KEY"
 ```
 
-Не `OPENAI_API_KEY` и не `ANTHROPIC_API_KEY` — именно `ANTHROPIC_AUTH_TOKEN`.
+Not `OPENAI_API_KEY` and not `ANTHROPIC_API_KEY` — it must be `ANTHROPIC_AUTH_TOKEN`.
 
-### «401» в Codex / Cursor
-Эти клиенты используют **OpenAI-стиль** с `/v1`:
+### 401 in Codex / Cursor
+These clients use the **OpenAI style** with `/v1`:
 
 ```bash
 export OPENAI_BASE_URL="https://api.stabion.store/v1"
-export OPENAI_API_KEY="sk-ВАШ_КЛЮЧ"
+export OPENAI_API_KEY="sk-YOUR_KEY"
 ```
 
-### «403» при вызове модели
-Пакет ограничен группой моделей. Посмотрите на странице проверки, какие модели открыты для ключа, либо купите пакет «All Models».
+### 403 when calling a model
+The pack is limited to a model group. Check the key check page for the models your key unlocks, or buy an "All Models" pack.
 
-### Дневной лимит
-`429` с текстом про daily limit — на daily-пакетах лимит запросов сбрасывается в **00:00 UTC**. Ключ работает снова автоматически, ничего перевыпускать не нужно.
+### Daily limit
+A `429` mentioning the daily limit means the daily quota is used up. On daily packs the limit resets at **00:00 UTC**; the key works again automatically, no reissue needed.
 
-### Срок действия
-Ключ перестаёт работать через 3/7/10/30 дней после **первого запроса**. Проверить дату окончания — [stabion.store/check](https://stabion.store/check).
+### Expiry
+A key stops working 3/7/10/30 days after its **first request**. Check the expiry date at [stabion.store/check](https://stabion.store/check).
 
-## Диагностика по шагам
+## Step-by-step diagnosis
 
 ```bash
-# 1. Проверка ключа и списка моделей
+# 1. Check the key and the model list
 curl -s https://api.stabion.store/v1/models \
-  -H "Authorization: Bearer sk-ВАШ_КЛЮЧ"
+  -H "Authorization: Bearer sk-YOUR_KEY"
 
-# 2. Минимальный запрос
+# 2. Minimal request
 curl -i https://api.stabion.store/v1/chat/completions \
-  -H "Authorization: Bearer sk-ВАШ_КЛЮЧ" \
+  -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"claude-opus-5-5","messages":[{"role":"user","content":"ping"}],"max_tokens":10}'
 ```
 
-Если `models` возвращает список — ключ жив и сеть в порядке. Дальше проблема в конкретном клиенте: адрес, переменная окружения или имя модели.
+If `models` returns a list, the key is alive and the network is fine. The remaining problem is in the client: base URL, environment variable, or model name.
 
-## Не помогло
+## Still stuck
 
-Напишите в [бот поддержки](https://t.me/stabionAPI_support_bot): модель, инструмент, текст ошибки, первые символы ключа (не весь ключ).
+Message the [support bot](https://t.me/stabionAPI_support_bot) with the model, the tool, the error text and the first characters of the key (never the full key).

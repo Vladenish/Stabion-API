@@ -1,39 +1,39 @@
-# NOTICE — товарные знаки и ограничения лицензии
+# NOTICE — trademarks and license scope
 
-Copyright (c) 2026 Stabion AI. Все права защищены в части, не покрытой лицензией MIT.
+Copyright (c) 2026 Stabion AI. All rights reserved to the extent not covered by the MIT License.
 
-Файл [LICENSE](LICENSE) (MIT) распространяется **только на код и технические примеры** в этом репозитории: фрагменты кода, curl-команды, конфигурационные файлы и сниппеты в каталоге `docs/`.
+The [LICENSE](LICENSE) file (MIT) applies **only to code and technical examples** in this repository: code snippets, curl commands, configuration files and snippets under `docs/`.
 
-## Что MIT не покрывает
+## What MIT does not cover
 
-Следующие материалы **не** лицензируются по MIT и не могут быть скопированы, изменены, переизданы или использованы в сторонних продуктах без письменного разрешения правообладателя:
+The following materials are **not** licensed under MIT and may not be copied, modified, redistributed or used in third-party products without written permission from the rights holder:
 
-1. **Товарные знаки и фирменное наименование** — «Stabion AI», «Stabion», логотипы и другие обозначения.
-2. **Домены** — `stabion.store`, `api.stabion.store`, `console.stabion.store` и связанные поддомены.
-3. **Тексты и оформление** — описания сервиса, рекламные материалы, таблицы тарифов ([pricing.md](pricing.md)), тексты документации как литературные произведения.
-4. **Графические материалы** — изображения, скриншоты, иконки, элементы дизайна.
-5. **Скрипты и данные сервиса** — исходный код бэкенда, конфигурация инфраструктуры, базы данных и любые учётные данные.
+1. **Trademarks and trade names** — "Stabion AI", "Stabion", logos and other marks.
+2. **Domains** — `stabion.store`, `api.stabion.store`, `console.stabion.store` and related subdomains.
+3. **Texts and presentation** — service descriptions, marketing copy, pricing tables ([pricing.md](pricing.md)), and documentation texts as literary works.
+4. **Graphics** — images, screenshots, icons, design elements.
+5. **Service scripts and data** — backend source code, infrastructure configuration, databases and any credentials.
 
-## Допустимое использование
+## Permitted use
 
-Без отдельного разрешения разрешается:
+Without separate permission you may:
 
-- читать репозиторий и ссылаться на него;
-- цитировать короткие фрагменты с указанием источника и ссылкой на [stabion.store](https://stabion.store);
-- использовать фрагменты кода и примеры в собственных разработках в соответствии с MIT;
-- форкать репозиторий на GitHub для личного ознакомления, при условии сохранения этого NOTICE.
+- read the repository and link to it;
+- quote short excerpts with attribution and a link to [stabion.store](https://stabion.store);
+- use code snippets and examples in your own work in accordance with MIT;
+- fork the repository on GitHub for personal reference, provided this NOTICE is preserved.
 
-## Запрещено
+## Prohibited
 
-- создавать копии сайта или сервиса под именем Stabion;
-- использовать название, логотип или домен в проектах, не связанных с Stabion AI;
-- переиздавать таблицы тарифов и тексты описания как свои;
-- выдавать материалы репозитория за продукт другого правообладателя.
+- making copies of the Stabion site or service under the Stabion name;
+- using the name, logo or domain in projects unrelated to Stabion AI;
+- republishing the pricing tables and description texts as your own;
+- presenting the repository materials as another party's product.
 
-## Условия обслуживания
+## Terms of service
 
-Покупка пакетов, возвраты, SLA и обработка персональных данных регулируются условиями, опубликованными на [stabion.store](https://stabion.store), а не настоящим репозиторием.
+Purchasing packs, refunds, SLA and personal data processing are governed by the terms published at [stabion.store](https://stabion.store), not by this repository.
 
-## Контакты
+## Contact
 
-Вопросы о лицензировании и разрешениях — через [бот поддержки](https://t.me/stabionAPI_support_bot).
+Licensing questions and permission requests — via the [support bot](https://t.me/stabionAPI_support_bot).

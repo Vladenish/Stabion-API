@@ -1,4 +1,4 @@
-# Stabion AI — API-доступ к лучшим AI-моделям
+# Stabion AI — API access to the best AI models
 
 [![Website](https://img.shields.io/badge/site-stabion.store-ff6a00)](https://stabion.store)
 [![Docs](https://img.shields.io/badge/docs-setup%20guides-blue)](https://stabion.store/docs)
@@ -6,71 +6,71 @@
 [![Telegram](https://img.shields.io/badge/telegram-@stabionAPI_support_bot-2CA5E0)](https://t.me/stabionAPI_support_bot)
 [![License: MIT](https://img.shields.io/badge/license-MIT%20(code%20only)-yellow)](LICENSE)
 
-**Stabion AI** — магазин пакетов API-ключей к топовым AI-моделям: Claude, GPT, DeepSeek, Qwen, GLM, Kimi, MiniMax, MiMo, Doubao.
-Один ключ формата `sk-...` работает в любом инструменте — Claude Code, Codex CLI, Cursor, OpenAI SDK, LangChain, curl.
+**Stabion AI** sells API key packs for top AI models: Claude, GPT, DeepSeek, Qwen, GLM, Kimi, MiniMax, MiMo, Doubao.
+One `sk-...` key works in any tool — Claude Code, Codex CLI, Cursor, OpenAI SDK, LangChain, curl.
 
-> 💡 Не нужно регистрировать аккаунты у десятка провайдеров и привязывать карты в каждом. Купили пакет → получили ключ → работаете.
+> 💡 No signing up with a dozen providers, no card to bind in each of them. Buy a pack → get a key → start building.
 
 ---
 
-## Быстрый старт
+## Quick start
 
-1. **Купите пакет** — [stabion.store](https://stabion.store). 95 пакетов под разные задачи и бюджеты.
-2. **Получите ключ** — начинается с `sk-`, активируется первым запросом.
-3. **Вставьте ключ в свой инструмент** — гайды для каждого ниже.
-4. **Проверьте остаток** — [stabion.store/check](https://stabion.store/check), без входа в аккаунт.
+1. **Buy a pack** — [stabion.store](https://stabion.store). 95 packs for different workloads and budgets.
+2. **Get your key** — it starts with `sk-` and activates on first use.
+3. **Paste it into your tool** — guides for each one below.
+4. **Check your balance** — [stabion.store/check](https://stabion.store/check), no sign-in needed.
 
-### Адреса API
+### API endpoints
 
-| Стиль | Base URL | Используется в |
+| Style | Base URL | Used by |
 |---|---|---|
 | Anthropic | `https://api.stabion.store` | Claude Code, Anthropic SDK |
 | OpenAI | `https://api.stabion.store/v1` | Codex CLI, Cursor, OpenAI SDK, LangChain |
 
-### Проверка ключа прямо из терминала
+### Verify a key from the terminal
 
 ```bash
 curl https://api.stabion.store/v1/models \
-  -H "Authorization: Bearer sk-ВАШ_КЛЮЧ"
+  -H "Authorization: Bearer sk-YOUR_KEY"
 ```
 
 ---
 
-## Что продаётся
+## What you get
 
-95 пакетов в четырёх форматах:
+95 packs in four formats:
 
-| Тип пакета | Что даёт | Для кого |
+| Pack type | What it limits | Best for |
 |---|---|---|
-| **Token pack** | Лимит токенов на ключ (50M / 100M / 500M) | Длинные контексты, агенты, кодинг |
-| **Request pack** | Фиксированное число запросов (до 10 000) | Чёткий бюджет, предсказуемая нагрузка |
-| **Daily request pack** | Запросов в день, обновляется в 00:00 UTC | Продакшн-боты с ровной нагрузкой |
-| **Credit pack** | Долларовый кредит, списание по официальным ценам моделей | Плавающая нагрузка на разных моделях |
+| **Token pack** | Tokens per key (50M / 100M / 500M / 1B / 5B / 10B) | Long context, agents, coding |
+| **Request pack** | Total requests (up to 10,000) | A fixed, predictable budget |
+| **Daily request pack** | Requests per day, resets at 00:00 UTC | Production bots with steady load |
+| **Credit pack** | Dollar credit billed at official model prices | Variable load across models |
 
-Цены — от **$0.90** до **$252** за пакет. Полная сетка: [pricing.md](pricing.md) или [stabion.store](https://stabion.store).
+Prices range from **$0.90** to **$252** per pack. Full grid: [pricing.md](pricing.md) or [stabion.store](https://stabion.store).
 
-Доступные модели: `claude-fable-5-2`, `claude-opus-5-5`, `gpt-6.2-sol`, `deepseek-v4.1-flash`, `qwen4-max`, `glm-5.4`, `kimi-k3.1-pro`, `MiniMax-M4`, `mimo-v2.6-pro`, `doubao-seed-2.1-pro` и другие — 33 модели в каталоге.
+Available models include `claude-fable-5-2`, `claude-opus-5-5`, `gpt-6.2-sol`, `deepseek-v4.1-flash`, `qwen4-max`, `glm-5.4`, `kimi-k3.1-pro`, `MiniMax-M4`, `mimo-v2.6-pro`, `doubao-seed-2.1-pro` and more — 33 models in the catalog.
 
 ---
 
-## Установка в популярные инструменты
+## Setup for popular tools
 
 ### Claude Code
 ```bash
 export ANTHROPIC_BASE_URL="https://api.stabion.store"
-export ANTHROPIC_AUTH_TOKEN="sk-ВАШ_КЛЮЧ"
+export ANTHROPIC_AUTH_TOKEN="sk-YOUR_KEY"
 claude
 ```
 
 ### Codex CLI
 ```bash
 export OPENAI_BASE_URL="https://api.stabion.store/v1"
-export OPENAI_API_KEY="sk-ВАШ_КЛЮЧ"
+export OPENAI_API_KEY="sk-YOUR_KEY"
 codex
 ```
 
 ### Cursor
-`Settings → Models → OpenAI API Key` → вставьте ключ, затем в `Override OpenAI Base URL` укажите `https://api.stabion.store/v1`.
+`Settings → Models → OpenAI API Key` → paste your key, then set `Override OpenAI Base URL` to `https://api.stabion.store/v1`.
 
 ### OpenAI SDK (Python)
 ```python
@@ -78,12 +78,12 @@ from openai import OpenAI
 
 client = OpenAI(
     base_url="https://api.stabion.store/v1",
-    api_key="sk-ВАШ_КЛЮЧ",
+    api_key="sk-YOUR_KEY",
 )
 
 resp = client.chat.completions.create(
     model="claude-opus-5-5",
-    messages=[{"role": "user", "content": "Привет!"}],
+    messages=[{"role": "user", "content": "Hello!"}],
 )
 print(resp.choices[0].message.content)
 ```
@@ -94,53 +94,53 @@ import anthropic
 
 client = anthropic.Anthropic(
     base_url="https://api.stabion.store",
-    api_key="sk-ВАШ_КЛЮЧ",
+    api_key="sk-YOUR_KEY",
 )
 
 msg = client.messages.create(
     model="claude-opus-5-5",
     max_tokens=1024,
-    messages=[{"role": "user", "content": "Привет!"}],
+    messages=[{"role": "user", "content": "Hello!"}],
 )
 print(msg.content[0].text)
 ```
 
-Полные гайды со всеми клиентами (Cline, Roo, Continue, Open WebUI, Aider, Zed, MCP) — в [docs/](docs/) или на [stabion.store/docs](https://stabion.store/docs).
+Full guides for every client (Cline, Roo, Continue, Open WebUI, Aider, Zed, MCP) — in [docs/](docs/) or at [stabion.store/docs](https://stabion.store/docs).
 
 ---
 
-## Как работает срок действия
+## How key validity works
 
-Ключ **активируется первым запросом**, а не в момент покупки. Отсчёт валидности (3, 7, 10 или 30 дней) начинается именно тогда — можно купить заранее.
+A key **activates on its first request**, not when you buy it. The validity countdown (3, 7, 10 or 30 days) starts at that moment — so you can buy ahead of time.
 
-Ключ перестаёт работать, когда:
-- закончился лимит токенов / запросов / кредита;
-- истёк срок действия;
-- исчерпан дневной лимит (сбрасывается в 00:00 UTC — ключ работает снова автоматически).
+A key stops working when:
+- its token, request or credit allowance is used up;
+- it expires;
+- a daily key hits its daily limit (the limit resets at 00:00 UTC and the key works again automatically).
 
 ---
 
-## Поддержка
+## Support
 
-| Канал | Где |
+| Channel | Where |
 |---|---|
-| 🤖 Telegram-бот поддержки | [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot) — пишите в любой момент, ответит специалист |
-| 📖 Гайды по настройке | [stabion.store/docs](https://stabion.store/docs) |
-| 🔍 Проверка ключа | [stabion.store/check](https://stabion.store/check) |
+| 🤖 Telegram support bot | [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot) — message any time, a specialist will answer |
+| 📖 Setup guides | [stabion.store/docs](https://stabion.store/docs) |
+| 🔍 Key check | [stabion.store/check](https://stabion.store/check) |
 
 ---
 
-## Лицензирование
+## Licensing
 
-Код и примеры в этом репозитории (сниппеты, конфиги, curl-команды) — под [MIT](LICENSE).
+The code and examples in this repository (snippets, configs, curl commands) are released under the [MIT license](LICENSE).
 
-Тексты, тарифы, логотипы, название **Stabion AI** и домены **stabion.store** / **api.stabion.store** лицензией MIT **не покрываются** — см. [NOTICE](NOTICE.md). Использование этих материалов в собственных продуктах и публикациях требует письменного разрешения.
+Texts, pricing, logos, the **Stabion AI** name and the **stabion.store** / **api.stabion.store** domains are **not** covered by MIT — see [NOTICE](NOTICE.md). Reusing these materials in other products or publications requires written permission.
 
 ---
 
 <p align="center">
-  <a href="https://stabion.store">Сайт</a> ·
-  <a href="https://stabion.store/docs">Документация</a> ·
-  <a href="https://stabion.store/check">Проверка ключа</a> ·
-  <a href="https://t.me/stabionAPI_support_bot">Поддержка</a>
+  <a href="https://stabion.store">Website</a> ·
+  <a href="https://stabion.store/docs">Documentation</a> ·
+  <a href="https://stabion.store/check">Key check</a> ·
+  <a href="https://t.me/stabionAPI_support_bot">Support</a>
 </p>

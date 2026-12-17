@@ -1,11 +1,11 @@
-# Модели
+# Models
 
-Доступный набор моделей зависит от пакета: часть пакетов открывает все модели, часть — только группу.
-Точный список для вашего ключа — на [stabion.store/check](https://stabion.store/check).
+The model set depends on the pack: some packs unlock every model, others only a group.
+The exact list for your key is at [stabion.store/check](https://stabion.store/check).
 
-## Каталог
+## Catalog
 
-| Провайдер | Модели |
+| Provider | Models |
 |---|---|
 | Anthropic | `claude-fable-5-1`, `claude-fable-5-2`, `claude-opus-5-5`, `claude-sonnet-5-5` |
 | ByteDance / Doubao | `doubao-seed-2.1-lite`, `doubao-seed-2.1-pro` |
@@ -17,23 +17,23 @@
 | Qwen | `qwen3.8-flash`, `qwen3.8-max`, `qwen3.8-max-0902`, `qwen4-max`, `qwen4-max-preview` |
 | Z.ai / GLM | `glm-5.2`, `glm-5.3`, `glm-5.3-flash`, `glm-5.4` |
 
-## Как указывать имя модели
+## How to reference a model
 
-Имя модели указывается ровно так, как в списке — в регистре каталога. Для OpenAI-совместимых клиентов иногда нужен префикс провайдера:
+Use the exact name, in the catalog's case. OpenAI-compatible clients sometimes need a provider prefix:
 
 ```
 # OpenAI SDK / curl
 model = "claude-opus-5-5"
 
-# Aider (префикс провайдера)
+# Aider (provider prefix)
 aider --model openai/claude-opus-5-5
 ```
 
-## Кратко о выборе
+## Choosing quickly
 
-| Задача | Модели |
+| Task | Models |
 |---|---|
-| Кодинг, агенты, длинный контекст | `claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.2-sol` |
-| Быстрые и дешёвые задачи | `deepseek-v4.1-flash`, `qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash` |
-| Мультиязычные, китайский язык | `qwen4-max`, `glm-5.4`, `kimi-k3.1-pro`, `MiniMax-M4` |
-| Локальные задачи без больших затрат | `deepseek-v4.1-flash`, `doubao-seed-2.1-lite` |
+| Coding, agents, long context | `claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.2-sol` |
+| Fast, cheap workloads | `deepseek-v4.1-flash`, `qwen3.8-flash`, `glm-5.3-flash`, `mimo-v2.6-flash` |
+| Multilingual, Chinese language | `qwen4-max`, `glm-5.4`, `kimi-k3.1-pro`, `MiniMax-M4` |
+| Low-cost everyday tasks | `deepseek-v4.1-flash`, `doubao-seed-2.1-lite` |

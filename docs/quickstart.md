@@ -1,49 +1,49 @@
-# Быстрый старт
+# Quick start
 
-## 1. Купите пакет
+## 1. Buy a pack
 
-Откройте [stabion.store](https://stabion.store), выберите пакет по задаче и бюджету. Помощь в выборе — [pricing.md](../pricing.md).
+Open [stabion.store](https://stabion.store), pick a pack that matches your workload and budget. Help choosing: [pricing.md](../pricing.md).
 
-Форматы: токены, число запросов, запросы в день, долларовый кредит.
+Formats: tokens, total requests, requests per day, dollar credit.
 
-## 2. Получите ключ
+## 2. Get your key
 
-После оплаты в личном кабинете появится ключ вида:
+After payment your key appears in the dashboard:
 
 ```
 sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
-Сохраните его в менеджере секретов или в переменной окружения. Не коммитьте ключ в git.
+Store it in a secrets manager or an environment variable. Never commit a key to git.
 
-## 3. Сделайте первый запрос
+## 3. Make your first request
 
-Первый запрос **активирует** ключ и запускает отсчёт срока действия.
+The first request **activates** the key and starts the validity countdown.
 
 ```bash
 curl https://api.stabion.store/v1/chat/completions \
-  -H "Authorization: Bearer sk-ВАШ_КЛЮЧ" \
+  -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "claude-opus-5-5",
-    "messages": [{"role": "user", "content": "Скажи одно слово: работает"}],
+    "messages": [{"role": "user", "content": "Reply with one word: works"}],
     "max_tokens": 20
   }'
 ```
 
-Ожидаемый ответ — JSON с полем `choices[0].message.content`.
+The response is JSON with `choices[0].message.content`.
 
-## 4. Проверьте остаток
+## 4. Check your balance
 
 ```bash
-curl https://api.stabion.store/v1/models -H "Authorization: Bearer sk-ВАШ_КЛЮЧ"
+curl https://api.stabion.store/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
 ```
 
-Полный отчёт по ключу — [stabion.store/check](https://stabion.store/check): остаток, срок, доступные модели.
+Full key report — [stabion.store/check](https://stabion.store/check): remaining allowance, expiry date, available models.
 
-## 5. Подключите свой инструмент
+## 5. Connect your tool
 
-- [Claude Code, Codex, Cursor и другие →](tools.md)
+- [Claude Code, Codex, Cursor and others →](tools.md)
 - [OpenAI SDK, Anthropic SDK, LangChain →](sdk.md)
 
-Что-то не работает — [Ошибки и диагностика](troubleshooting.md) или бот поддержки [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot).
+Something is broken — see [Errors and troubleshooting](troubleshooting.md) or the support bot [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot).
