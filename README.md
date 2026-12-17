@@ -53,6 +53,43 @@ Available models include `claude-fable-5-2`, `claude-opus-5-5`, `gpt-6.2-sol`, `
 
 ---
 
+## Images and video
+
+Text models are not the only thing on offer. A separate **media API** generates images and video on a credit balance: **$1 = 10 credits**, credits bought in blocks from 50 ($5) to 50,000.
+
+```bash
+curl https://api.stabion.store/v1/media/generate \
+  -H "Authorization: Bearer sk-YOUR_KEY" \
+  -H "Idempotency-Key: fox-001" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"nano-banana-3","mode":"t2i","prompt":"a red fox in the snow","params":{"size":"2K"},"max_credits":"0.50"}'
+```
+
+- Prices are **held** when a generation starts and **charged** on delivery; failed or cancelled jobs are refunded.
+- Every output link is signed and lives for **24 hours** — download what you want to keep.
+- Full reference: [docs/media-api.md](docs/media-api.md).
+
+### Studio
+
+No code needed: open [stabion.store/studio](https://stabion.store/studio), paste your key and generate images and video in the browser. The key stays in the tab and is never put in a link.
+
+### MCP — media inside your AI tool
+
+An MCP server lets Claude Code, the Claude app, Codex, Cursor and VS Code generate images and video right from the chat:
+
+```
+https://console.stabion.store/mcp
+```
+
+```bash
+claude mcp add --transport http media https://console.stabion.store/mcp \
+  --header "Authorization: Bearer $MEDIA_API_KEY"
+```
+
+Setup for every client: [docs/mcp.md](docs/mcp.md).
+
+---
+
 ## Setup for popular tools
 
 ### Claude Code
@@ -107,6 +144,27 @@ print(msg.content[0].text)
 
 Full guides for every client (Cline, Roo, Continue, Open WebUI, Aider, Zed, MCP) — in [docs/](docs/) or at [stabion.store/docs](https://stabion.store/docs).
 
+### Windows PowerShell
+
+```powershell
+Invoke-RestMethod -Method Post -Uri "https://api.stabion.store/v1/chat/completions" `
+  -Headers @{ Authorization = "Bearer sk-YOUR_KEY" } `
+  -ContentType "application/json" `
+  -Body '{"model":"claude-opus-5-5","messages":[{"role":"user","content":"Say hello"}]}'
+```
+
+Use PowerShell rather than Command Prompt — curl quoting differs there.
+
+### Anthropic-style messages endpoint
+
+```bash
+curl https://api.stabion.store/v1/messages \
+  -H "Authorization: Bearer sk-YOUR_KEY" \
+  -H "anthropic-version: 2023-06-01" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"claude-opus-5-5","max_tokens":256,"messages":[{"role":"user","content":"Say hello"}]}'
+```
+
 ---
 
 ## How key validity works
@@ -118,6 +176,8 @@ A key stops working when:
 - it expires;
 - a daily key hits its daily limit (the limit resets at 00:00 UTC and the key works again automatically).
 
+On request-based keys, some heavier models count as more than one request per call. The [check page](https://stabion.store/check) lists which models do this. Token-based keys only count tokens.
+
 ---
 
 ## Support
@@ -127,6 +187,7 @@ A key stops working when:
 | 🤖 Telegram support bot | [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot) — message any time, a specialist will answer |
 | 📖 Setup guides | [stabion.store/docs](https://stabion.store/docs) |
 | 🔍 Key check | [stabion.store/check](https://stabion.store/check) |
+| ❓ FAQ | [docs/faq.md](docs/faq.md) |
 
 ---
 

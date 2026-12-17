@@ -2,6 +2,8 @@
 
 Everything you need to start working with a Stabion AI API key.
 
+## Text models
+
 | Guide | What it covers |
 |---|---|
 | [Quick start](quickstart.md) | Buy, activate, first request in 3 minutes |
@@ -9,19 +11,38 @@ Everything you need to start working with a Stabion AI API key.
 | [SDKs and frameworks](sdk.md) | OpenAI SDK (Python/Node), Anthropic SDK, LangChain, LlamaIndex |
 | [Models](models.md) | Model list and how to reference them correctly |
 | [Errors and troubleshooting](troubleshooting.md) | Status codes, limits, common problems |
+
+## Images and video
+
+| Guide | What it covers |
+|---|---|
+| [Images and video API](media-api.md) | Credits, generation, polling, uploads, cancellation, full endpoint reference |
+| [MCP for AI tools](mcp.md) | Claude Code, Claude app, Codex, Cursor, VS Code |
+
+## General
+
+| Guide | What it covers |
+|---|---|
+| [FAQ](faq.md) | Buying, limits, models, credits, security |
 | [Pricing](../pricing.md) | Pack grid and what to choose |
 
 ## Base URLs
 
 ```
-Anthropic style:  https://api.stabion.store
-OpenAI style:     https://api.stabion.store/v1
+Text (Anthropic style):  https://api.stabion.store
+Text (OpenAI style):     https://api.stabion.store/v1
+Media:                   https://api.stabion.store/v1/media
+MCP server:              https://console.stabion.store/mcp
 ```
 
-The rule is simple: a tool that asks for an "Anthropic base URL" gets the address **without** `/v1`. A tool that asks for an "OpenAI base URL" gets the address **with** `/v1`.
+The rule for text models: a tool that asks for an "Anthropic base URL" gets the address **without** `/v1`. A tool that asks for an "OpenAI base URL" gets the address **with** `/v1`.
 
-## The key
+## Keys
 
-- Format: `sk-...`, issued after you buy a pack.
-- Activates on first request.
-- Balance and expiry: [stabion.store/check](https://stabion.store/check).
+- Text keys: format `sk-...`, issued after you buy a pack, activate on first request.
+- Media keys: created on the Credits page, up to 10 per account, spend your credit balance.
+- The same key works across the API, the Studio and MCP.
+
+## Checking usage
+
+[stabion.store/check](https://stabion.store/check) — remaining allowance, expiry date and the models available to your key. For media credits use `GET /v1/media/balance`.
