@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="brand/logo.png" alt="Stabion AI" width="320">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/logo.png">
+    <img src="brand/logo-dark.png" alt="Stabion AI" width="320">
+  </picture>
 </p>
 
 # Stabion AI — API access to the best AI models
