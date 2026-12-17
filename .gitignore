@@ -1,0 +1,21 @@
+# Секреты и окружение
+.env
+.env.*
+*.key
+*.pem
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+package-lock.json
