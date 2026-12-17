@@ -47,3 +47,5 @@ Full key report — [stabion.store/check](https://stabion.store/check): remainin
 - [OpenAI SDK, Anthropic SDK, LangChain →](sdk.md)
 
 Something is broken — see [Errors and troubleshooting](troubleshooting.md) or the support bot [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot).
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for news, new models and price changes.

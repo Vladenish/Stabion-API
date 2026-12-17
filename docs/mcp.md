@@ -131,3 +131,5 @@ If both work, try: "Make a picture of a red fox in the snow. Tell me the model a
 | `rate_limited` | Too many calls in a minute | Wait a minute and try again |
 | `content_policy_violation` | The prompt or a file was refused | Change the prompt. Nothing was charged |
 | Output link answers `410` | The 24 hours are over | Generate again |
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for news, new models and price changes.

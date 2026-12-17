@@ -3,7 +3,8 @@
 [![Website](https://img.shields.io/badge/site-stabion.store-ff6a00)](https://stabion.store)
 [![Docs](https://img.shields.io/badge/docs-setup%20guides-blue)](https://stabion.store/docs)
 [![Key check](https://img.shields.io/badge/check-key%20status-green)](https://stabion.store/check)
-[![Telegram](https://img.shields.io/badge/telegram-@stabionAPI_support_bot-2CA5E0)](https://t.me/stabionAPI_support_bot)
+[![Telegram channel](https://img.shields.io/badge/telegram-@stabion__api-2CA5E0)](https://t.me/stabion_api)
+[![Support bot](https://img.shields.io/badge/support-bot-0088cc)](https://t.me/stabionAPI_support_bot)
 [![License: MIT](https://img.shields.io/badge/license-MIT%20(code%20only)-yellow)](LICENSE)
 
 **Stabion AI** sells API key packs for top AI models: Claude, GPT, DeepSeek, Qwen, GLM, Kimi, MiniMax, MiMo, Doubao.
@@ -184,6 +185,7 @@ On request-based keys, some heavier models count as more than one request per ca
 
 | Channel | Where |
 |---|---|
+| 📣 Telegram channel | [@stabion_api](https://t.me/stabion_api) — news, new models, price changes |
 | 🤖 Telegram support bot | [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot) — message any time, a specialist will answer |
 | 📖 Setup guides | [stabion.store/docs](https://stabion.store/docs) |
 | 🔍 Key check | [stabion.store/check](https://stabion.store/check) |
@@ -203,5 +205,6 @@ Texts, pricing, logos, the **Stabion AI** name and the **stabion.store** / **api
   <a href="https://stabion.store">Website</a> ·
   <a href="https://stabion.store/docs">Documentation</a> ·
   <a href="https://stabion.store/check">Key check</a> ·
-  <a href="https://t.me/stabionAPI_support_bot">Support</a>
+  <a href="https://t.me/stabionAPI_support_bot">Support</a> ·
+  <a href="https://t.me/stabion_api">Telegram</a>
 </p>

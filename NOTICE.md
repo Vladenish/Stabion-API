@@ -37,3 +37,5 @@ Purchasing packs, refunds, SLA and personal data processing are governed by the 
 ## Contact
 
 Licensing questions and permission requests — via the [support bot](https://t.me/stabionAPI_support_bot).
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for news, new models and price changes.

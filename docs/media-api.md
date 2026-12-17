@@ -29,6 +29,8 @@ The answer describes the account that owns the key: `available`, `reserved` (hel
 
 ## 1. List models
 
+A static catalog with prices is in [media-models.md](media-models.md); the live list comes from this endpoint.
+
 ```bash
 curl "https://api.stabion.store/v1/media/models?type=image" \
   -H "Authorization: Bearer sk-YOUR_KEY"
@@ -268,3 +270,5 @@ Your list of generations is kept forever, even though the files themselves are r
 curl "https://api.stabion.store/v1/media/tasks?type=video&state=failed&q=cat&since=$(date -d '7 days ago' +%s)&with_total=1" \
   -H "Authorization: Bearer sk-YOUR_KEY"
 ```
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for new models and price changes.

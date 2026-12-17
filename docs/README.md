@@ -23,6 +23,7 @@ Everything you need to start working with a Stabion AI API key.
 
 | Guide | What it covers |
 |---|---|
+| [Image and video models](media-models.md) | 33 media models with prices in credits |
 | [FAQ](faq.md) | Buying, limits, models, credits, security |
 | [Pricing](../pricing.md) | Pack grid and what to choose |
 
@@ -46,3 +47,7 @@ The rule for text models: a tool that asks for an "Anthropic base URL" gets the 
 ## Checking usage
 
 [stabion.store/check](https://stabion.store/check) — remaining allowance, expiry date and the models available to your key. For media credits use `GET /v1/media/balance`.
+
+## Stay updated
+
+New models, price changes and service news are posted in the Telegram channel [@stabion_api](https://t.me/stabion_api).

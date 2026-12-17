@@ -24,3 +24,5 @@ Thanks for your interest in Stabion AI.
 ## Questions
 
 Service questions rather than documentation — [support bot](https://t.me/stabionAPI_support_bot).
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for news, new models and price changes.

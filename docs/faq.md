@@ -69,3 +69,7 @@ Delete it in the dashboard and create a new one in its place.
 
 **Why does support ask for the first characters of the key only?**
 To identify the account without exposing the key. Never send the full key to anyone, including support.
+
+## Where do I follow updates?
+
+New models, price changes and service announcements are posted in the Telegram channel [@stabion_api](https://t.me/stabion_api). For one-to-one help use the support bot [@stabionAPI_support_bot](https://t.me/stabionAPI_support_bot).

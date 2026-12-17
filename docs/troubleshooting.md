@@ -67,3 +67,5 @@ If `models` returns a list, the key is alive and the network is fine. The remain
 ## Still stuck
 
 Message the [support bot](https://t.me/stabionAPI_support_bot) with the model, the tool, the error text and the first characters of the key (never the full key).
+
+Follow the Telegram channel [@stabion_api](https://t.me/stabion_api) for news, new models and price changes.
