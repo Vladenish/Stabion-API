@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="brand/logo.png" alt="Stabion AI" width="320">
+</p>
+
 # Stabion AI — API access to the best AI models
 
 [![Website](https://img.shields.io/badge/site-stabion.store-ff6a00)](https://stabion.store)
@@ -197,7 +201,7 @@ On request-based keys, some heavier models count as more than one request per ca
 
 The code and examples in this repository (snippets, configs, curl commands) are released under the [MIT license](LICENSE).
 
-Texts, pricing, logos, the **Stabion AI** name and the **stabion.store** / **api.stabion.store** domains are **not** covered by MIT — see [NOTICE](NOTICE.md). Reusing these materials in other products or publications requires written permission.
+Texts, pricing, logos, the **Stabion AI** name and the **stabion.store** / **api.stabion.store** domains are **not** covered by MIT — see [NOTICE](NOTICE.md). Logo files and usage rules: [brand/](brand/README.md). Reusing these materials in other products or publications requires written permission.
 
 ---
 

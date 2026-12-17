@@ -26,6 +26,7 @@ Everything you need to start working with a Stabion AI API key.
 | [Image and video models](media-models.md) | 33 media models with prices in credits |
 | [FAQ](faq.md) | Buying, limits, models, credits, security |
 | [Pricing](../pricing.md) | Pack grid and what to choose |
+| [Brand assets](../brand/README.md) | Logo files and usage rules |
 
 ## Base URLs
 
