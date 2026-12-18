@@ -23,7 +23,7 @@ One `sk-...` key works in any tool — Claude Code, Codex CLI, Cursor, OpenAI SD
 
 ## Quick start
 
-1. **Buy a pack** — [stabion.store](https://stabion.store). 95 packs for different workloads and budgets.
+1. **Buy a pack** — [stabion.store](https://stabion.store). 99 packs for different workloads and budgets.
 2. **Get your key** — it starts with `sk-` and activates on first use.
 3. **Paste it into your tool** — guides for each one below.
 4. **Check your balance** — [stabion.store/check](https://stabion.store/check), no sign-in needed.
@@ -46,7 +46,7 @@ curl https://api.stabion.store/v1/models \
 
 ## What you get
 
-95 packs in four formats:
+99 packs in four formats:
 
 | Pack type | What it limits | Best for |
 |---|---|---|
